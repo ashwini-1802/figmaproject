@@ -1,0 +1,85 @@
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: background-image 1.2s ease-in-out;
+}
+
+/* overlay */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin-left: 80px;
+  padding-top: 140px;
+  color: #fff;
+}
+
+/* fade animation */
+.fade {
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content h1 {
+  font-size: 72px;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  padding: 10px 22px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* bottom services */
+.hero-services {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.service-box h4 {
+  font-size: 16px;
+}
+
+.service-box p {
+  font-size: 13px;
+  color: #ccc;
+}

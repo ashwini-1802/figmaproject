@@ -1,0 +1,50 @@
+.team-section {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.team-subtitle {
+  color: #ff3b3b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.team-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.team-card {
+  text-align: left;
+}
+
+.img-box {
+  border: 2px solid #ddd;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.img-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.team-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.team-card p {
+  font-size: 12px;
+  color: #777;
+  text-transform: uppercase;
+}

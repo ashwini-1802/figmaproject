@@ -1,0 +1,19 @@
+.team-hero {
+  width: 100%;
+  min-height: 380px;        /* screenshot jaisa */
+  background-image: url("../assets/images/aboutus.png");
+  background-size: cover;  /* image cut hot asel tar 'contain' try kara */
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+}
+
+.team-hero-overlay {
+  width: 100%;
+  text-align: center;
+  padding: 60px 120px;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+}

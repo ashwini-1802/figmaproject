@@ -1,0 +1,70 @@
+.mission-vision {
+  width: 100%;
+  padding: 70px 80px;
+  background: #fff;
+}
+
+.mv-header {
+  margin-bottom: 40px;
+}
+
+.mv-small {
+  color: red;
+  font-weight: 600;
+}
+
+.mv-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 5px 0;
+}
+
+.mv-line {
+  width: 100%;
+  height: 3px;
+  background: red;
+  margin-top: 10px;
+}
+
+.mv-cards {
+  display: flex;
+  gap: 30px;
+}
+
+.mv-card {
+  width: 50%;
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+.mv-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.mv-card h3 {
+  margin: 15px 0 8px;
+  font-size: 18px;
+}
+
+.mv-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mission-vision {
+    padding: 40px 20px;
+  }
+
+  .mv-cards {
+    flex-direction: column;
+  }
+
+  .mv-card {
+    width: 100%;
+  }
+}

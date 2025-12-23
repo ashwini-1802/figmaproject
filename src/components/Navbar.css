@@ -1,0 +1,69 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 30px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.nav-logo img {
+  height: 32px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* Menu */
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-item {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  background: #4b2aad;
+}
+
+/* Contact Button */
+.nav-btn button {
+  background: #e32619;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav-btn button:hover {
+  background: #c91f14;
+}
+
+.nav-menu a.active {
+  background: #5b2ccf;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+

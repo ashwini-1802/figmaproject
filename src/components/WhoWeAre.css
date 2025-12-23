@@ -1,0 +1,50 @@
+.who-section {
+  width: 100%;
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.who-container {
+  display: flex;
+  border: 1px solid #ccc;
+}
+
+.who-image {
+  width: 35%;
+  position: relative;
+}
+
+.who-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.who-content {
+  width: 65%;
+  padding: 40px;
+}
+
+.who-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.who-content .red {
+  color: #e60000;
+}
+
+.red-line {
+  width: 100%;
+  height: 3px;
+  background: #e60000;
+  margin: 10px 0 20px;
+}
+
+.who-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 15px;
+}

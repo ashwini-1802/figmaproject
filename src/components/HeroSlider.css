@@ -1,0 +1,22 @@
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full screen like your image */
+  overflow: hidden;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;        /* image cut avoid */
+  background-position: center;   /* center focus */
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}

@@ -1,0 +1,50 @@
+.founder-section {
+  width: 100%;
+  padding: 40px 0;
+  background: #fff;
+}
+
+.founder-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.founder-image {
+  flex: 1;
+}
+
+.founder-image img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  background: #fff;
+}
+
+.founder-content {
+  flex: 1.2;
+}
+
+.founder-label {
+  color: #e63946;
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.founder-content h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.founder-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 14px;
+}
